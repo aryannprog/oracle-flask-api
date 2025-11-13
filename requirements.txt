@@ -1,0 +1,3 @@
+Flask
+SQLAlchemy
+cx_Oracle
